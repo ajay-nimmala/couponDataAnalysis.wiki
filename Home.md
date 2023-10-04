@@ -34,7 +34,7 @@ Continuing the analysis, did some plotting to understand coupon accepted for eac
 
 1. Coupon Type – As we can see from the data that Carry out & Take Away coupons are the highest percentage of accepted coupons, followed by the restaurants coupons. Within restaurants as well, cheaper restaurants (<20) have higher acceptance rate. Coffee house coupons are most accepted from a volume POV, but their rejection rate is also equal (50-50). Following charts reflect the same based on data as well as in plotly’s density heatmap
 
-![](plots/HG - CouponType - Accepted_Vs_NotAccepted.jpg)
+![](https://github.com/ajay-nimmala/couponDataAnalysis/blob/main/plots/HG%20-%20CouponType%20-%20Accepted_Vs_NotAccepted.jpg)
 
 
 
